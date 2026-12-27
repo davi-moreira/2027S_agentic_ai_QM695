@@ -90,17 +90,17 @@ Your final percentage is the weighted total of the components below plus any ext
 ### Attendance and Participation (5%)
 
 -   **Attendance (2%).** Most of the learning in this course happens in the room. Attendance is recorded with iClicker. You earn the full credit with an attendance rate of at least **85%**.
--   **Participation (3%).** The activities that keep the course on track: the setup check, the student profile survey, the syllabus quiz, the team check-in, the midterm practice, the feedback and reflection surveys, and the reviews of the capstone presentations. They are graded for completion.
+-   **Participation (3%).** The activities that keep the course on track: the setup check, the student profile survey, the syllabus quiz, the team check-in, the midterm practice, the feedback and reflection surveys, and the reviews of the capstone presentations. They are graded for completion, except the syllabus quiz, which counts your right answers. You have two attempts.
 
 ### Agent Studio (20%)
 
 -   Ten classes have a graded Agent Studio. The **eight best** count, so you can miss two for any reason without a make-up.
--   Each studio is worth 2.5% of the course grade: **1.75%** for the work of the pair or team (Core 0.50, Challenge 1.00, Decision 0.25) and **0.75%** for your individual exit ticket.
+-   Each studio is worth 2.5% of the course grade: **1.75%** for the work of the pair or team (100 points: Core 30, Challenge 55, Decision 15) and **0.75%** for your individual exit ticket.
 -   The first two studios are done in pairs, and each of you submits your own notebook. From the third studio on, the team submits one notebook.
 
 ### Quizzes (5%)
 
--   Five short quizzes on Brightspace, 1% each. The third one is a practice for the midterm. The dates are on the [Schedule](schedule.qmd) page and on Brightspace.
+-   Five short quizzes on Brightspace, 1% each. The third one is a practice for the midterm. The dates are on Brightspace.
 
 ### Midterm (25%)
 
