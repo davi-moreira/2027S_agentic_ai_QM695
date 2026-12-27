@@ -1,0 +1,41 @@
+project:
+  type: website
+  output-dir: docs
+  render:
+    - "*.qmd"
+  # Fail-closed gate on the Instructor page. This step encrypts docs/instructor.html in place with the
+  # instructor password. If the password is missing or the encryption fails, the render stops.
+  post-render:
+    - _adm/_instructor_page/scripts/postrender.sh
+
+website:
+  title: "QM 69500: Agentic AI for Business Analytics"
+  sidebar:
+    background: primary
+    logo: "images/qm_695_logo.png"
+    pinned: true
+    align: center
+    tools:
+      - icon: github
+        href: https://github.com/davi-moreira/2027S_agentic_ai_QM695
+        text: GitHub
+    style: docked
+    contents:
+      - href: index.qmd
+        text: Home
+      - href: syllabus.qmd
+        text: Syllabus
+      - href: material.qmd
+        text: Material
+      - href: schedule.qmd
+        text: Schedule
+      - href: instructor.qmd
+        text: Instructor
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+
+editor: visual

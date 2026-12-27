@@ -1,0 +1,69 @@
+---
+title: "QM 69500: Agentic AI for Business Analytics"
+subtitle: "Mitch. Daniels School of Business, Purdue University"
+---
+
+<br>
+
+<center>
+
+*IMPORTANT*
+
+*This document does not replace the official information in the course brightspace page*
+
+</center>
+
+<br>
+
+### Course Description and Objectives
+
+This course explores the design, development, and governance of agentic AI for business analytics and decision making. An **AI agent** is a model that can use tools and choose its next step until a goal is met. You will learn how agents work, build them, test them, protect them, and decide when a business should (and should not) use one.
+
+One question holds the course together. A real public company, Casey's, saw its margin fall from 24.9% to 20.2% in one year. **Why?** Every class adds one ability to your agent, and every ability is one step of an analytics project: get the data, check it, read the reports, forecast, test, report, and act safely. By the end, your own agents answer the question with evidence. Then your team builds an agent for a business problem of its choice.
+
+The course uses an **active-learning** approach. Every class has a short lecture and an **Agent Studio**, where you build something that works before you leave the room.
+
+**You do not need to be a programmer.** Most of what you write is plain English: the instructions, rules, and tests that make an agent useful. The code is given and explained.
+
+**Course Website**: [https://davi-moreira.github.io/2027S_agentic_ai_QM695/](https://davi-moreira.github.io/2027S_agentic_ai_QM695/){target="_blank"}
+
+**Meets:** Mondays and Wednesdays, 2:50 to 4:20 PM, RAWL 4082, March 8 to April 28, 2027. Check the Course Brightspace page for details.
+
+### Instructor: [Professor Davi Moreira](https://davi-moreira.github.io)
+
+-   Office: Young Hall 1019
+-   Email: [dcordeir\@purdue.edu](mailto:dcordeir@purdue.edu)
+-   Office hours: Check the Course Brightspace page for details.
+-   Individual Appointments: Check the Course Brightspace page for details.
+
+### Learning Outcomes
+
+By the end of this course, students will be able to:
+
+1.  **Explain the foundations of agentic AI for analytics**: how an agent differs from a traditional analytics pipeline and from a chatbot, and what autonomy, planning, tool use, memory, and feedback loops mean.
+2.  **Design, build, and integrate AI agents for analytics workflows** that prepare data, explore it, visualize it, and produce insights, using external data and proper tools.
+3.  **Design collaborative multi-agent architectures** and evaluate them for accuracy, robustness, cost, and trust, with benchmarks, human review, and automated tests.
+4.  **Assess business value, security, and governance**: find good use cases, compare building and buying, estimate the return, and design guardrails and human oversight.
+5.  **Communicate agent-driven insights** to business audiences, with their limitations and confidence levels, in a clear and useful way.
+
+### Prerequisites
+
+MGMT 67000 (Business Analytics). No programming experience is required beyond the willingness to run and read short pieces of code.
+
+### Course Materials
+
+-   **Textbook**: none. There is nothing to buy.
+-   **Notebooks**: one Google Colab notebook for each class, available on Brightspace.
+-   **Computing**: bring a laptop to **every class**. Everything runs in the browser, so you do not install anything.
+-   **AI models**: two free services, **Purdue GenAI Studio** and the free level of the **Google Gemini API**. The first notebook shows how to create your keys.
+-   **Data**: real, public, and free: the reports of Casey's General Stores to the U.S. Securities and Exchange Commission, and the *Iowa Liquor Sales* data of the State of Iowa.
+
+### Course Infra-structure
+
+**Brightspace:** The Course Brightspace Page <https://purdue.brightspace.com/> should be checked on a regular basis for announcements and course material.
+
+**Course Website:** This class website will be used throughout the course, but it does not replace the Course Brightspace Page.
+
+::: {style="font-size: 0.8rem; margin-top: 2rem;"}
+Data: "Iowa Liquor Sales, 2025" and "Iowa Liquor Sales, 2026," Iowa Department of Revenue, Alcohol Operations Bureau, [Iowa Data Hub](https://data.iowa.gov/catalog/dataset/1263){target="_blank"}. License: CC BY 4.0. Some values were changed for teaching.
+:::

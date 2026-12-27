@@ -1,0 +1,25 @@
+/* Links */
+a {
+  color: #8e6f3e !important;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #6e5630 !important;
+  text-decoration: underline;
+}
+
+code {
+  color: #041E42;
+}
+
+/* Sidebar in Purdue gold */
+#quarto-sidebar {
+  background-color: #CFB991;
+}
+
+/* The logo is a transparent symbol: show it whole, on the gold */
+.sidebar-logo {
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+}

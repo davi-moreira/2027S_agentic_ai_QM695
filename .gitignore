@@ -1,0 +1,28 @@
+# This repository is PUBLIC and holds only the course website.
+# Everything is ignored first. Only the files of the public site are allowed back, one by one.
+/*
+!/.gitignore
+!/README.md
+!/_quarto.yml
+!/styles.css
+!/index.qmd
+!/syllabus.qmd
+!/material.qmd
+!/schedule.qmd
+!/images/
+!/docs/
+
+# Never, even inside the allowed folders
+/instructor.qmd
+*.ipynb
+*.csv
+*.json.bak
+.DS_Store
+.env
+*.key
+page_password.txt
+docs/**/*.ipynb
+# docs/instructor.html is NOT ignored on purpose: it is published encrypted, and the pre-commit hook checks that.
+
+/.quarto/
+**/*.quarto_ipynb

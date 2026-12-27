@@ -1,0 +1,177 @@
+---
+title: "Syllabus"
+author: "Davi Moreira"
+---
+
+<br>
+
+<center>
+
+*IMPORTANT*
+
+*This document does not replace the official syllabus in the course brightspace page*
+
+</center>
+
+<br>
+
+## Course Description and Objectives
+
+This course explores the design, development, and governance of agentic AI for business analytics and decision making. An **AI agent** is a model that can use tools and choose its next step until a goal is met. You will learn how agents work, build them, test them, protect them, and decide when a business should (and should not) use one.
+
+The topics follow the steps of an analytics project: getting data, checking and exploring it, reading documents, forecasting, testing, reporting, working in teams of agents, security and human approval, and the decision to launch.
+
+The course uses an **active-learning** approach built around one real business question. Every class has a short lecture and an **Agent Studio**, where you build something that works before you leave the room.
+
+**Course Website**: [https://davi-moreira.github.io/2027S_agentic_ai_QM695/](https://davi-moreira.github.io/2027S_agentic_ai_QM695/){target="_blank"}
+
+**Credits:** 2. **Meets:** Mondays and Wednesdays, 2:50 to 4:20 PM, RAWL 4082, March 8 to April 28, 2027. There is no class during spring break (March 15 to 20).
+
+## Instructor
+
+### Instructor: [Professor Davi Moreira](https://davi-moreira.github.io)
+
+-   Office: Young Hall 1019
+-   Email: [dcordeir\@purdue.edu](mailto:dcordeir@purdue.edu)
+-   Office hours: Check the Course Brightspace page for details.
+-   Individual Appointments: Check the Course Brightspace page for details.
+
+## Learning Outcomes
+
+By the end of this course, students will be able to:
+
+1.  **Explain the foundations of agentic AI for analytics**: how an agent differs from a traditional analytics pipeline and from a chatbot, and what autonomy, planning, tool use, memory, and feedback loops mean.
+2.  **Design, build, and integrate AI agents for analytics workflows** that prepare data, explore it, visualize it, and produce insights, using external data and proper tools.
+3.  **Design collaborative multi-agent architectures** and evaluate them for accuracy, robustness, cost, and trust, with benchmarks, human review, and automated tests.
+4.  **Assess business value, security, and governance**: find good use cases, compare building and buying, estimate the return, and design guardrails and human oversight.
+5.  **Communicate agent-driven insights** to business audiences, with their limitations and confidence levels, in a clear and useful way.
+
+## Prerequisites
+
+MGMT 67000 (Business Analytics). No programming experience is required beyond the willingness to run and read short pieces of code.
+
+## Course Materials
+
+1.  **Textbook**
+    -   None. There is nothing to buy in this course.
+2.  **Notebooks**
+    -   One Google Colab notebook for each class, plus a launchpad notebook (NB00) that you complete before the first class. They are on Brightspace.
+3.  **Computing Requirements**
+    -   Bring a laptop to **every class**. Everything runs in the browser. You need a Google account for Colab.
+4.  **AI Models**
+    -   **Purdue GenAI Studio**, free with your Purdue account, and the free level of the **Google Gemini API** as a second choice. NB00 shows how to create your keys and how to keep them safe.
+    -   Paid models are shown in class. You never need to buy one.
+
+## Course Infrastructure
+
+-   **Brightspace**: The Course Brightspace Page (<https://purdue.brightspace.com/>) should be checked on a regular basis for announcements, material, assignments, and due dates.
+-   **Course Website**: This class website will be used throughout the course, but it does not replace the Course Brightspace Page.
+
+## How Class Works
+
+1.  **Before class:** read the topic page on Brightspace and open the notebook of the day.
+2.  **In class, first half:** a short lecture with live examples.
+3.  **In class, second half:** the **Agent Studio**. You build, test, and hand in. It has three parts: the **Core**, which everyone completes, the **Challenge**, with new questions that your agent has not seen, and the **Decision**, where you say what a manager should do with the result.
+4.  **Before you leave:** a short individual **exit ticket** on Brightspace.
+
+## Assessments and Grading
+
+Your final percentage is the weighted total of the components below plus any extra credit. The letter-grade policy is in the official syllabus on Brightspace.
+
+| **Assessment**                                          | **Weight** |
+|---------------------------------------------------------|:----------:|
+| **Attendance and Participation**                        |     5%     |
+| **Agent Studio** (in class: team work 14%, individual exit tickets 6%) |    20%     |
+| **Quizzes** (five, on Brightspace)                      |     5%     |
+| **Midterm** (in class, on paper, individual)            |    25%     |
+| **Agent Arena** (live competition 7%, failure analysis 3%) |    10%     |
+| **Capstone** (team project, see below)                  |    35%     |
+
+### Attendance and Participation (5%)
+
+-   **Attendance (2%).** Most of the learning in this course happens in the room. Attendance is recorded with iClicker. You earn the full credit with an attendance rate of at least **85%**.
+-   **Participation (3%).** The activities that keep the course on track: the setup check, the student profile survey, the syllabus quiz, the team check-in, the midterm practice, the feedback and reflection surveys, and the reviews of the capstone presentations. They are graded for completion.
+
+### Agent Studio (20%)
+
+-   Ten classes have a graded Agent Studio. The **eight best** count, so you can miss two for any reason without a make-up.
+-   Each studio is worth 2.5% of the course grade: **1.75%** for the work of the pair or team (Core 0.50, Challenge 1.00, Decision 0.25) and **0.75%** for your individual exit ticket.
+-   The first two studios are done in pairs, and each of you submits your own notebook. From the third studio on, the team submits one notebook.
+
+### Quizzes (5%)
+
+-   Five short quizzes on Brightspace, 1% each. The third one is a practice for the midterm. The dates are on the [Schedule](schedule.qmd) page and on Brightspace.
+
+### Midterm (25%)
+
+-   In class, on paper, individual. No AI, no laptop, no phone. You may bring **one page of handwritten notes**.
+-   Three parts: multiple-choice questions on a business case, a printed agent trace to read and repair, and a decision about which of two business problems needs an agent, with the design of that agent.
+-   NB08 is a practice notebook in the same format.
+
+### Agent Arena (10%)
+
+-   A live competition in class. Every team brings one agent, and all teams receive the same new data and the same questions at the same time.
+-   **Live score, 7%.** A score of 80 out of 100 earns full credit, whatever your place on the leaderboard.
+-   **Failure analysis, 3%.** A short page about one thing that went wrong, why, and how you repaired it.
+
+### Capstone (35%)
+
+Your team builds one agent for one real decision-maker, with public or synthetic data.
+
+| **Part**                                                  | **Weight** | **Who**    |
+|-----------------------------------------------------------|:----------:|------------|
+| Step 1. Map: is this a good problem for an agent?         |     1%     | Team       |
+| Step 2. Blueprint: how it works and how you will test it  |     2%     | Team       |
+| Step 3. Working pipeline: one question, start to finish   |     3%     | Team       |
+| Step 4. Launch package: agent, scorecard, business brief  |    14%     | Team       |
+| Presentation with a live demo and questions               |     5%     | Team       |
+| Explain Your Agent: a short check in class, on paper      |     5%     | Individual |
+| Peer evaluation                                           |     5%     | Individual |
+
+The **peer evaluation** is confidential. Your score compares the ratings you receive with the average of your own team, so it rewards people who carried their share.
+
+## Late Work and Make-ups
+
+-   Every deadline is at **11:59 PM Eastern** unless Brightspace says otherwise. Late work is not accepted without an arrangement made in advance or an official excuse.
+-   A missed Agent Studio is covered by the two that are dropped.
+-   A make-up of the midterm needs a documented, university-approved reason. Except for emergencies, write to me at least 7 days before the exam.
+
+## Grade Challenges
+
+You have **3 calendar days** from the release of a grade to submit a challenge. During the last week of class, the window is **1 calendar day**, so that final grades can be computed on time. Send an email with the course and section, your name, the assignment, the specific deduction, and a clear reason that refers to the instructions or the rubric. A challenge must rest on a real discrepancy in the content or in the grading.
+
+## Course Policies and Additional Details
+
+### Extra Credit Opportunities
+
+-   Check the Course Brightspace page for details.
+
+### AI Policy
+
+This is a course about AI, and you will use it in every class. The goal is that **you** understand what you build.
+
+-   **Allowed:** AI tools to brainstorm, to explain a concept, to write or repair code, and to improve your writing in the Agent Studio and the capstone.
+-   **Not allowed:** AI tools in the quizzes, the exit tickets, the midterm, and the Explain Your Agent check.
+-   **Always:** check what the AI gives you, say where you used it, and be ready to explain every part of your work without it.
+-   **Never** put private or confidential data into an AI tool, and never write a key or a password in a notebook.
+
+### Keys to Success
+
+1.  **Come to class.** About two thirds of the grade is earned in the room.
+2.  **Read the trace.** When an agent is wrong, the answer is almost always in the steps it took.
+3.  **Change one thing at a time.** It is the only way to know what helped.
+4.  **Ask early.** If something is not clear, ask in class or come to office hours.
+
+### Accessibility and Well-Being
+
+Purdue University strives to make learning experiences as accessible as possible. If you anticipate or experience physical or academic barriers based on disability, please let me know so that we can discuss options. You are also encouraged to contact the Disability Resource Center at <drc@purdue.edu> or 765-494-1247.
+
+If you or someone you know is feeling overwhelmed, depressed, or in need of support, contact Counseling and Psychological Services (CAPS) at 765-494-6995 or <https://www.purdue.edu/caps/>.
+
+### Additional Information
+
+Refer to Brightspace for deadlines, academic integrity policies, accommodations, CAPS information, and non-discrimination statements.
+
+### Subject to Change Policy
+
+While we will endeavor to maintain the course schedule, the syllabus may be adjusted to accommodate the learning pace and needs of the class.

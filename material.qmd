@@ -1,0 +1,86 @@
+---
+title: "Materials"
+author: "Davi Moreira"
+format:
+  html:
+    page-layout: full
+    toc: false
+---
+
+<!-- Written by _production/build_site.py. Change course_data.py or that script, not this file. -->
+
+```{=html}
+<style>
+  .overflow-table { font-size: 0.85rem; width: 100%; table-layout: fixed; line-height: 1.25; }
+  .overflow-table table { table-layout: fixed; width: 100%; }
+  .overflow-table th, .overflow-table td { padding: 0.35rem; text-align: left; word-wrap: break-word; vertical-align: top; }
+  .overflow-table th:nth-child(1), .overflow-table td:nth-child(1) { width: 26%; }
+  .overflow-table th:nth-child(2), .overflow-table td:nth-child(2) { width: 13%; }
+  .overflow-table th:nth-child(3), .overflow-table td:nth-child(3) { width: 13%; }
+  .overflow-table th:nth-child(4), .overflow-table td:nth-child(4) { width: 48%; }
+  .caseband { font-size: 0.92rem; font-weight: 600; padding: 0.55rem 0.9rem; margin: 1.3rem 0 0 0; border-radius: 7px 7px 0 0;
+    background: #CFB991; color: #1a1a1a; border-left: 7px solid #8E6F3E; }
+  .caseband p { margin: 0; }
+  .caseband-case2 { background: #373A36; color: #ffffff; border-left: 7px solid #CFB991; }
+  .caseband .case-q { font-weight: 400; font-style: italic; opacity: 0.9; }
+  .below-table { font-size: 0.85rem; line-height: 1.25; margin-top: 1rem; }
+</style>
+```
+
+**One notebook and one Agent Studio for each class.** The **notebooks**, the **data**, and the **assignments** are on the **Course Brightspace** page. The videos and readings below are free and optional. They are a good place to start if a topic is new to you.
+
+<br>
+
+::: {.caseband}
+🚀 **Module 1** · One agent that works · [Can you trust the number it gives you?]{.case-q}
+:::
+
+::: overflow-table
+| Topic | Notebook | Data | Supplementary Materials |
+|------------------------------------------------------------------------------|---------------------------------------|---------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------|
+| **What Is an Agent?** | Course Brightspace | Course Brightspace | \- [**Video**: Large Language Models explained briefly (3Blue1Brown, 7:58 min)](https://www.youtube.com/watch?v=LPZh9BOjkQs){target="_blank"}<br>- [**Video**: What are AI Agents? (IBM Technology, 12:28 min)](https://www.youtube.com/watch?v=F8NKVhkZZWI){target="_blank"}<br>- [**Reading**: Building effective agents (Anthropic)](https://www.anthropic.com/research/building-effective-agents){target="_blank"} |
+| **The Agent Loop and Its Tools** | Course Brightspace | Course Brightspace | \- [**Video**: What is Tool Calling? Connecting LLMs to Your Data (IBM Technology, 4:56 min)](https://www.youtube.com/watch?v=h8gMhXYAv1k){target="_blank"}<br>- [**Video**: 4 Types of AI Agent Loops: From Human-Led to Autonomous (IBM Technology, 9:08 min)](https://www.youtube.com/watch?v=4LINhsEZEDI){target="_blank"}<br>- [**Reading**: Understanding AI Agents through the Thought-Action-Observation Cycle (Hugging Face)](https://huggingface.co/learn/agents-course/unit1/agent-steps-and-structure){target="_blank"} |
+| **Agents That Write and Run Code** | Course Brightspace | Course Brightspace | \- [**Video**: Data Quality Explained (IBM Technology, 3:53 min)](https://www.youtube.com/watch?v=5HcDJ8e9NwY){target="_blank"}<br>- [**Video**: Supercharge Your Workflows with AI-First Colab (Google for Developers, 7:39 min)](https://www.youtube.com/watch?v=SThT9rw0sPU){target="_blank"}<br>- [**Video**: Why AI Agents Need Sandboxes for Security & Access Control (IBM Technology, 6:18 min)](https://www.youtube.com/watch?v=iR4Cy-RURbo){target="_blank"} |
+| **Context, Documents, and Memory** | Course Brightspace | Course Brightspace | \- [**Video**: What is Retrieval-Augmented Generation (RAG)? (IBM Technology, 6:35 min)](https://www.youtube.com/watch?v=T-D1OfcDW1M){target="_blank"}<br>- [**Video**: What is a Context Window? Unlocking LLM Secrets (IBM Technology, 11:30 min)](https://www.youtube.com/watch?v=-QVoIxEpFkM){target="_blank"}<br>- [**Video**: Word Embedding and Word2Vec, Clearly Explained!!! (StatQuest with Josh Starmer, 16:11 min)](https://www.youtube.com/watch?v=viZrOnJclY0){target="_blank"} |
+| **Planning and Prediction** | Course Brightspace | Course Brightspace | \- [**Video**: Forecasting Principles & Practice: 5.2 Some simple forecasting methods (OTexts, 15:04 min)](https://www.youtube.com/watch?v=t_uxAGQ-qTY){target="_blank"}<br>- [**Video**: Data Leakage (Cynthia Rudin, 3:20 min)](https://www.youtube.com/watch?v=fE_25esn-5U){target="_blank"}<br>- [**Video**: Correlation and causality | Statistical studies | Probability and Statistics | Khan Academy (Khan Academy, 10:45 min)](https://www.youtube.com/watch?v=ROpbdO-gRUo){target="_blank"} |
+:::
+
+::: {.caseband .caseband-case2}
+🔎 **Module 2** · An agent you can trust · [How do you know that it works?]{.case-q}
+:::
+
+::: overflow-table
+| Topic | Notebook | Data | Supplementary Materials |
+|------------------------------------------------------------------------------|---------------------------------------|---------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Testing Agents** | Course Brightspace | Course Brightspace | \- [**Video**: LLM as a Judge: Scaling AI Evaluation Strategies (IBM Technology, 6:08 min)](https://www.youtube.com/watch?v=trfUBIDeI1Y){target="_blank"}<br>- [**Video**: LangSmith explained in 5 minutes (LangChain, 5:32 min)](https://www.youtube.com/watch?v=KPcEhLoh-Wc){target="_blank"}<br>- [**Reading**: Demystifying evals for AI agents (Anthropic)](https://www.anthropic.com/research/demystifying-evals-for-ai-agents){target="_blank"} |
+| **Connections and Skills** | Course Brightspace | Course Brightspace | \- [**Video**: What is MCP? Integrate AI Agents with Databases & APIs (IBM Technology, 3:46 min)](https://www.youtube.com/watch?v=eur8dUO9mvE){target="_blank"}<br>- [**Video**: Claude Agent Skills Explained (Anthropic, 3:14 min)](https://www.youtube.com/watch?v=fOxC44g8vig){target="_blank"}<br>- [**Video**: Introduction to Agent2Agent (A2A) Protocol (Google Cloud Tech, 7:59 min)](https://www.youtube.com/watch?v=Fbr_Solax1w){target="_blank"} |
+| **Midterm Exam** | Course Brightspace | Course Brightspace | \- [**Video**: Skills vs MCP vs RAG vs Memory: What AI Agents Need to Know (IBM Technology, 9:10 min)](https://www.youtube.com/watch?v=X4FVEEegCbk){target="_blank"}<br>- [**Video**: Why Agentic AI Fails: Infinite Loops, Planning Errors, and More (IBM Technology, 12:45 min)](https://www.youtube.com/watch?v=D37Ijn2o5U0){target="_blank"} |
+:::
+
+::: {.caseband}
+🤝 **Module 3** · Beyond one agent · [When do you need more, and what can go wrong?]{.case-q}
+:::
+
+::: overflow-table
+| Topic | Notebook | Data | Supplementary Materials |
+|------------------------------------------------------------------------------|---------------------------------------|---------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Teams of Agents** | Course Brightspace | Course Brightspace | \- [**Video**: Multi Agent Systems Explained: How AI Agents & LLMs Work Together (IBM Technology, 7:57 min)](https://www.youtube.com/watch?v=sWH0T4Zez6I){target="_blank"}<br>- [**Video**: n8n Quick Start Tutorial: Build Your First Workflow [2025] (n8n, 14:47 min)](https://www.youtube.com/watch?v=4cQWJViybAQ){target="_blank"}<br>- [**Reading**: How we built our multi-agent research system (Anthropic)](https://www.anthropic.com/research/multi-agent-research-system){target="_blank"} |
+| **Security, Guardrails, and Human Approval** | Course Brightspace | Course Brightspace | \- [**Video**: Generative AI's Greatest Flaw - Computerphile (Computerphile, 12:22 min)](https://www.youtube.com/watch?v=rAEqP9VEhe8){target="_blank"}<br>- [**Video**: Top 10 Security Risks in AI Agents Explained (IBM Technology, 8:58 min)](https://www.youtube.com/watch?v=soFWS8NBcSU){target="_blank"}<br>- [**Video**: 1 Click Human in The Loop | New Human Review n8n Node (n8n, 5:20 min)](https://www.youtube.com/watch?v=1540pDeGZD0){target="_blank"} |
+| **The Frontier and the Agent Arena** | Course Brightspace | Course Brightspace | \- [**Video**: What is Claude Code? (Claude, 2:55 min)](https://www.youtube.com/watch?v=fl1DSmwQKKY){target="_blank"}<br>- [**Video**: Claude | Computer use for automating operations (Anthropic, 2:03 min)](https://www.youtube.com/watch?v=ODaHJzOyVCQ){target="_blank"}<br>- [**Reading**: Measuring AI Ability to Complete Long Software Tasks (METR)](https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/){target="_blank"} |
+:::
+
+::: {.caseband .caseband-case2}
+💼 **Module 4** · From agent to business · [Would a manager launch it?]{.case-q}
+:::
+
+::: overflow-table
+| Topic | Notebook | Data | Supplementary Materials |
+|------------------------------------------------------------------------------|---------------------------------------|---------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Ship It? Cost, Value, and Governance** | Course Brightspace | Course Brightspace | \- [**Video**: What Drives AI Costs? From Model Size to AI Agents (IBM Technology, 10:29 min)](https://www.youtube.com/watch?v=TDVSP1ragTA){target="_blank"}<br>- [**Video**: Mastering AI Risk: NIST's Risk Management Framework Explained (IBM Technology, 8:49 min)](https://www.youtube.com/watch?v=0oeD2Wf25wY){target="_blank"}<br>- [**Reading**: Workers with less experience gain the most from generative AI (MIT Sloan)](https://mitsloan.mit.edu/ideas-made-to-matter/workers-less-experience-gain-most-generative-ai){target="_blank"} |
+| **Capstone Presentations, Day 1** | Course Brightspace | Course Brightspace |  |
+| **Capstone Presentations, Day 2** | Course Brightspace | Course Brightspace |  |
+:::
+
+::: below-table
+Data: "Iowa Liquor Sales, 2025" and "Iowa Liquor Sales, 2026," Iowa Department of Revenue, Alcohol Operations Bureau, [Iowa Data Hub](https://data.iowa.gov/catalog/dataset/1263){target="_blank"}. License: CC BY 4.0. Some values were changed for teaching. Casey's results come from its reports to the U.S. Securities and Exchange Commission.
+:::

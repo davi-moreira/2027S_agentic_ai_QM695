@@ -1,0 +1,142 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "QM 69500: Agentic AI for Business Analytics",
+    "section": "",
+    "text": "IMPORTANT\nThis document does not replace the official information in the course brightspace page\n\n\n\nCourse Description and Objectives\nThis course explores the design, development, and governance of agentic AI for business analytics and decision making. An AI agent is a model that can use tools and choose its next step until a goal is met. You will learn how agents work, build them, test them, protect them, and decide when a business should (and should not) use one.\nOne question holds the course together. A real public company, Casey’s, saw its margin fall from 24.9% to 20.2% in one year. Why? Every class adds one ability to your agent, and every ability is one step of an analytics project: get the data, check it, read the reports, forecast, test, report, and act safely. By the end, your own agents answer the question with evidence. Then your team builds an agent for a business problem of its choice.\nThe course uses an active-learning approach. Every class has a short lecture and an Agent Studio, where you build something that works before you leave the room.\nYou do not need to be a programmer. Most of what you write is plain English: the instructions, rules, and tests that make an agent useful. The code is given and explained.\nCourse Website: https://davi-moreira.github.io/2027S_agentic_ai_QM695/\nMeets: Mondays and Wednesdays, 2:50 to 4:20 PM, RAWL 4082, March 8 to April 28, 2027. Check the Course Brightspace page for details.\n\n\nInstructor: Professor Davi Moreira\n\nOffice: Young Hall 1019\nEmail: dcordeir@purdue.edu\nOffice hours: Check the Course Brightspace page for details.\nIndividual Appointments: Check the Course Brightspace page for details.\n\n\n\nLearning Outcomes\nBy the end of this course, students will be able to:\n\nExplain the foundations of agentic AI for analytics: how an agent differs from a traditional analytics pipeline and from a chatbot, and what autonomy, planning, tool use, memory, and feedback loops mean.\nDesign, build, and integrate AI agents for analytics workflows that prepare data, explore it, visualize it, and produce insights, using external data and proper tools.\nDesign collaborative multi-agent architectures and evaluate them for accuracy, robustness, cost, and trust, with benchmarks, human review, and automated tests.\nAssess business value, security, and governance: find good use cases, compare building and buying, estimate the return, and design guardrails and human oversight.\nCommunicate agent-driven insights to business audiences, with their limitations and confidence levels, in a clear and useful way.\n\n\n\nPrerequisites\nMGMT 67000 (Business Analytics). No programming experience is required beyond the willingness to run and read short pieces of code.\n\n\nCourse Materials\n\nTextbook: none. There is nothing to buy.\nNotebooks: one Google Colab notebook for each class, available on Brightspace.\nComputing: bring a laptop to every class. Everything runs in the browser, so you do not install anything.\nAI models: two free services, Purdue GenAI Studio and the free level of the Google Gemini API. The first notebook shows how to create your keys.\nData: real, public, and free: the reports of Casey’s General Stores to the U.S. Securities and Exchange Commission, and the Iowa Liquor Sales data of the State of Iowa.\n\n\n\nCourse Infra-structure\nBrightspace: The Course Brightspace Page https://purdue.brightspace.com/ should be checked on a regular basis for announcements and course material.\nCourse Website: This class website will be used throughout the course, but it does not replace the Course Brightspace Page.\n\nData: “Iowa Liquor Sales, 2025” and “Iowa Liquor Sales, 2026,” Iowa Department of Revenue, Alcohol Operations Bureau, Iowa Data Hub. License: CC BY 4.0. Some values were changed for teaching.",
+    "crumbs": [
+      "Home"
+    ]
+  },
+  {
+    "objectID": "syllabus.html#course-description-and-objectives",
+    "href": "syllabus.html#course-description-and-objectives",
+    "title": "Syllabus",
+    "section": "Course Description and Objectives",
+    "text": "Course Description and Objectives\nThis course explores the design, development, and governance of agentic AI for business analytics and decision making. An AI agent is a model that can use tools and choose its next step until a goal is met. You will learn how agents work, build them, test them, protect them, and decide when a business should (and should not) use one.\nThe topics follow the steps of an analytics project: getting data, checking and exploring it, reading documents, forecasting, testing, reporting, working in teams of agents, security and human approval, and the decision to launch.\nThe course uses an active-learning approach built around one real business question. Every class has a short lecture and an Agent Studio, where you build something that works before you leave the room.\nCourse Website: https://davi-moreira.github.io/2027S_agentic_ai_QM695/\nCredits: 2. Meets: Mondays and Wednesdays, 2:50 to 4:20 PM, RAWL 4082, March 8 to April 28, 2027. There is no class during spring break (March 15 to 20).",
+    "crumbs": [
+      "Syllabus"
+    ]
+  },
+  {
+    "objectID": "syllabus.html#instructor",
+    "href": "syllabus.html#instructor",
+    "title": "Syllabus",
+    "section": "Instructor",
+    "text": "Instructor\n\nInstructor: Professor Davi Moreira\n\nOffice: Young Hall 1019\nEmail: dcordeir@purdue.edu\nOffice hours: Check the Course Brightspace page for details.\nIndividual Appointments: Check the Course Brightspace page for details.",
+    "crumbs": [
+      "Syllabus"
+    ]
+  },
+  {
+    "objectID": "syllabus.html#learning-outcomes",
+    "href": "syllabus.html#learning-outcomes",
+    "title": "Syllabus",
+    "section": "Learning Outcomes",
+    "text": "Learning Outcomes\nBy the end of this course, students will be able to:\n\nExplain the foundations of agentic AI for analytics: how an agent differs from a traditional analytics pipeline and from a chatbot, and what autonomy, planning, tool use, memory, and feedback loops mean.\nDesign, build, and integrate AI agents for analytics workflows that prepare data, explore it, visualize it, and produce insights, using external data and proper tools.\nDesign collaborative multi-agent architectures and evaluate them for accuracy, robustness, cost, and trust, with benchmarks, human review, and automated tests.\nAssess business value, security, and governance: find good use cases, compare building and buying, estimate the return, and design guardrails and human oversight.\nCommunicate agent-driven insights to business audiences, with their limitations and confidence levels, in a clear and useful way.",
+    "crumbs": [
+      "Syllabus"
+    ]
+  },
+  {
+    "objectID": "syllabus.html#prerequisites",
+    "href": "syllabus.html#prerequisites",
+    "title": "Syllabus",
+    "section": "Prerequisites",
+    "text": "Prerequisites\nMGMT 67000 (Business Analytics). No programming experience is required beyond the willingness to run and read short pieces of code.",
+    "crumbs": [
+      "Syllabus"
+    ]
+  },
+  {
+    "objectID": "syllabus.html#course-materials",
+    "href": "syllabus.html#course-materials",
+    "title": "Syllabus",
+    "section": "Course Materials",
+    "text": "Course Materials\n\nTextbook\n\nNone. There is nothing to buy in this course.\n\nNotebooks\n\nOne Google Colab notebook for each class, plus a launchpad notebook (NB00) that you complete before the first class. They are on Brightspace.\n\nComputing Requirements\n\nBring a laptop to every class. Everything runs in the browser. You need a Google account for Colab.\n\nAI Models\n\nPurdue GenAI Studio, free with your Purdue account, and the free level of the Google Gemini API as a second choice. NB00 shows how to create your keys and how to keep them safe.\nPaid models are shown in class. You never need to buy one.",
+    "crumbs": [
+      "Syllabus"
+    ]
+  },
+  {
+    "objectID": "syllabus.html#course-infrastructure",
+    "href": "syllabus.html#course-infrastructure",
+    "title": "Syllabus",
+    "section": "Course Infrastructure",
+    "text": "Course Infrastructure\n\nBrightspace: The Course Brightspace Page (https://purdue.brightspace.com/) should be checked on a regular basis for announcements, material, assignments, and due dates.\nCourse Website: This class website will be used throughout the course, but it does not replace the Course Brightspace Page.",
+    "crumbs": [
+      "Syllabus"
+    ]
+  },
+  {
+    "objectID": "syllabus.html#how-class-works",
+    "href": "syllabus.html#how-class-works",
+    "title": "Syllabus",
+    "section": "How Class Works",
+    "text": "How Class Works\n\nBefore class: read the topic page on Brightspace and open the notebook of the day.\nIn class, first half: a short lecture with live examples.\nIn class, second half: the Agent Studio. You build, test, and hand in. It has three parts: the Core, which everyone completes, the Challenge, with new questions that your agent has not seen, and the Decision, where you say what a manager should do with the result.\nBefore you leave: a short individual exit ticket on Brightspace.",
+    "crumbs": [
+      "Syllabus"
+    ]
+  },
+  {
+    "objectID": "syllabus.html#assessments-and-grading",
+    "href": "syllabus.html#assessments-and-grading",
+    "title": "Syllabus",
+    "section": "Assessments and Grading",
+    "text": "Assessments and Grading\nYour final percentage is the weighted total of the components below plus any extra credit. The letter-grade policy is in the official syllabus on Brightspace.\n\n\n\n\n\n\n\nAssessment\nWeight\n\n\n\n\nAttendance and Participation\n5%\n\n\nAgent Studio (in class: team work 14%, individual exit tickets 6%)\n20%\n\n\nQuizzes (five, on Brightspace)\n5%\n\n\nMidterm (in class, on paper, individual)\n25%\n\n\nAgent Arena (live competition 7%, failure analysis 3%)\n10%\n\n\nCapstone (team project, see below)\n35%\n\n\n\n\nAttendance and Participation (5%)\n\nAttendance (2%). Most of the learning in this course happens in the room. Attendance is recorded with iClicker. You earn the full credit with an attendance rate of at least 85%.\nParticipation (3%). The activities that keep the course on track: the setup check, the student profile survey, the syllabus quiz, the team check-in, the midterm practice, the feedback and reflection surveys, and the reviews of the capstone presentations. They are graded for completion.\n\n\n\nAgent Studio (20%)\n\nTen classes have a graded Agent Studio. The eight best count, so you can miss two for any reason without a make-up.\nEach studio is worth 2.5% of the course grade: 1.75% for the work of the pair or team (Core 0.50, Challenge 1.00, Decision 0.25) and 0.75% for your individual exit ticket.\nThe first two studios are done in pairs, and each of you submits your own notebook. From the third studio on, the team submits one notebook.\n\n\n\nQuizzes (5%)\n\nFive short quizzes on Brightspace, 1% each. The third one is a practice for the midterm. The dates are on the Schedule page and on Brightspace.\n\n\n\nMidterm (25%)\n\nIn class, on paper, individual. No AI, no laptop, no phone. You may bring one page of handwritten notes.\nThree parts: multiple-choice questions on a business case, a printed agent trace to read and repair, and a decision about which of two business problems needs an agent, with the design of that agent.\nNB08 is a practice notebook in the same format.\n\n\n\nAgent Arena (10%)\n\nA live competition in class. Every team brings one agent, and all teams receive the same new data and the same questions at the same time.\nLive score, 7%. A score of 80 out of 100 earns full credit, whatever your place on the leaderboard.\nFailure analysis, 3%. A short page about one thing that went wrong, why, and how you repaired it.\n\n\n\nCapstone (35%)\nYour team builds one agent for one real decision-maker, with public or synthetic data.\n\n\n\n\n\n\n\n\nPart\nWeight\nWho\n\n\n\n\nStep 1. Map: is this a good problem for an agent?\n1%\nTeam\n\n\nStep 2. Blueprint: how it works and how you will test it\n2%\nTeam\n\n\nStep 3. Working pipeline: one question, start to finish\n3%\nTeam\n\n\nStep 4. Launch package: agent, scorecard, business brief\n14%\nTeam\n\n\nPresentation with a live demo and questions\n5%\nTeam\n\n\nExplain Your Agent: a short check in class, on paper\n5%\nIndividual\n\n\nPeer evaluation\n5%\nIndividual\n\n\n\nThe peer evaluation is confidential. Your score compares the ratings you receive with the average of your own team, so it rewards people who carried their share.",
+    "crumbs": [
+      "Syllabus"
+    ]
+  },
+  {
+    "objectID": "syllabus.html#late-work-and-make-ups",
+    "href": "syllabus.html#late-work-and-make-ups",
+    "title": "Syllabus",
+    "section": "Late Work and Make-ups",
+    "text": "Late Work and Make-ups\n\nEvery deadline is at 11:59 PM Eastern unless Brightspace says otherwise. Late work is not accepted without an arrangement made in advance or an official excuse.\nA missed Agent Studio is covered by the two that are dropped.\nA make-up of the midterm needs a documented, university-approved reason. Except for emergencies, write to me at least 7 days before the exam.",
+    "crumbs": [
+      "Syllabus"
+    ]
+  },
+  {
+    "objectID": "syllabus.html#grade-challenges",
+    "href": "syllabus.html#grade-challenges",
+    "title": "Syllabus",
+    "section": "Grade Challenges",
+    "text": "Grade Challenges\nYou have 3 calendar days from the release of a grade to submit a challenge. During the last week of class, the window is 1 calendar day, so that final grades can be computed on time. Send an email with the course and section, your name, the assignment, the specific deduction, and a clear reason that refers to the instructions or the rubric. A challenge must rest on a real discrepancy in the content or in the grading.",
+    "crumbs": [
+      "Syllabus"
+    ]
+  },
+  {
+    "objectID": "syllabus.html#course-policies-and-additional-details",
+    "href": "syllabus.html#course-policies-and-additional-details",
+    "title": "Syllabus",
+    "section": "Course Policies and Additional Details",
+    "text": "Course Policies and Additional Details\n\nExtra Credit Opportunities\n\nCheck the Course Brightspace page for details.\n\n\n\nAI Policy\nThis is a course about AI, and you will use it in every class. The goal is that you understand what you build.\n\nAllowed: AI tools to brainstorm, to explain a concept, to write or repair code, and to improve your writing in the Agent Studio and the capstone.\nNot allowed: AI tools in the quizzes, the exit tickets, the midterm, and the Explain Your Agent check.\nAlways: check what the AI gives you, say where you used it, and be ready to explain every part of your work without it.\nNever put private or confidential data into an AI tool, and never write a key or a password in a notebook.\n\n\n\nKeys to Success\n\nCome to class. About two thirds of the grade is earned in the room.\nRead the trace. When an agent is wrong, the answer is almost always in the steps it took.\nChange one thing at a time. It is the only way to know what helped.\nAsk early. If something is not clear, ask in class or come to office hours.\n\n\n\nAccessibility and Well-Being\nPurdue University strives to make learning experiences as accessible as possible. If you anticipate or experience physical or academic barriers based on disability, please let me know so that we can discuss options. You are also encouraged to contact the Disability Resource Center at drc@purdue.edu or 765-494-1247.\nIf you or someone you know is feeling overwhelmed, depressed, or in need of support, contact Counseling and Psychological Services (CAPS) at 765-494-6995 or https://www.purdue.edu/caps/.\n\n\nAdditional Information\nRefer to Brightspace for deadlines, academic integrity policies, accommodations, CAPS information, and non-discrimination statements.\n\n\nSubject to Change Policy\nWhile we will endeavor to maintain the course schedule, the syllabus may be adjusted to accommodate the learning pace and needs of the class.",
+    "crumbs": [
+      "Syllabus"
+    ]
+  },
+  {
+    "objectID": "material.html",
+    "href": "material.html",
+    "title": "Materials",
+    "section": "",
+    "text": "One notebook and one Agent Studio for each class. The notebooks, the data, and the assignments are on the Course Brightspace page. The videos and readings below are free and optional. They are a good place to start if a topic is new to you.\n\n\n🚀 Module 1 · One agent that works · Can you trust the number it gives you?\n\n\n\n\n\nTopic\nNotebook\nData\nSupplementary Materials\n\n\n\n\nWhat Is an Agent?\nCourse Brightspace\nCourse Brightspace\n- Video: Large Language Models explained briefly (3Blue1Brown, 7:58 min)- Video: What are AI Agents? (IBM Technology, 12:28 min)- Reading: Building effective agents (Anthropic)\n\n\nThe Agent Loop and Its Tools\nCourse Brightspace\nCourse Brightspace\n- Video: What is Tool Calling? Connecting LLMs to Your Data (IBM Technology, 4:56 min)- Video: 4 Types of AI Agent Loops: From Human-Led to Autonomous (IBM Technology, 9:08 min)- Reading: Understanding AI Agents through the Thought-Action-Observation Cycle (Hugging Face)\n\n\nAgents That Write and Run Code\nCourse Brightspace\nCourse Brightspace\n- Video: Data Quality Explained (IBM Technology, 3:53 min)- Video: Supercharge Your Workflows with AI-First Colab (Google for Developers, 7:39 min)- Video: Why AI Agents Need Sandboxes for Security & Access Control (IBM Technology, 6:18 min)\n\n\nContext, Documents, and Memory\nCourse Brightspace\nCourse Brightspace\n- Video: What is Retrieval-Augmented Generation (RAG)? (IBM Technology, 6:35 min)- Video: What is a Context Window? Unlocking LLM Secrets (IBM Technology, 11:30 min)- Video: Word Embedding and Word2Vec, Clearly Explained!!! (StatQuest with Josh Starmer, 16:11 min)\n\n\nPlanning and Prediction\nCourse Brightspace\nCourse Brightspace\n- Video: Forecasting Principles & Practice: 5.2 Some simple forecasting methods (OTexts, 15:04 min)- Video: Data Leakage (Cynthia Rudin, 3:20 min)- [Video: Correlation and causality\n\n\n\n\n\n🔎 Module 2 · An agent you can trust · How do you know that it works?\n\n\n\n\n\nTopic\nNotebook\nData\nSupplementary Materials\n\n\n\n\nTesting Agents\nCourse Brightspace\nCourse Brightspace\n- Video: LLM as a Judge: Scaling AI Evaluation Strategies (IBM Technology, 6:08 min)- Video: LangSmith explained in 5 minutes (LangChain, 5:32 min)- Reading: Demystifying evals for AI agents (Anthropic)\n\n\nConnections and Skills\nCourse Brightspace\nCourse Brightspace\n- Video: What is MCP? Integrate AI Agents with Databases & APIs (IBM Technology, 3:46 min)- Video: Claude Agent Skills Explained (Anthropic, 3:14 min)- Video: Introduction to Agent2Agent (A2A) Protocol (Google Cloud Tech, 7:59 min)\n\n\nMidterm Exam\nCourse Brightspace\nCourse Brightspace\n- Video: Skills vs MCP vs RAG vs Memory: What AI Agents Need to Know (IBM Technology, 9:10 min)- Video: Why Agentic AI Fails: Infinite Loops, Planning Errors, and More (IBM Technology, 12:45 min)\n\n\n\n\n\n🤝 Module 3 · Beyond one agent · When do you need more, and what can go wrong?\n\n\n\n\n\nTopic\nNotebook\nData\nSupplementary Materials\n\n\n\n\nTeams of Agents\nCourse Brightspace\nCourse Brightspace\n- Video: Multi Agent Systems Explained: How AI Agents & LLMs Work Together (IBM Technology, 7:57 min)- Video: n8n Quick Start Tutorial: Build Your First Workflow [2025] (n8n, 14:47 min)- Reading: How we built our multi-agent research system (Anthropic)\n\n\nSecurity, Guardrails, and Human Approval\nCourse Brightspace\nCourse Brightspace\n- Video: Generative AI’s Greatest Flaw - Computerphile (Computerphile, 12:22 min)- Video: Top 10 Security Risks in AI Agents Explained (IBM Technology, 8:58 min)- [Video: 1 Click Human in The Loop\n\n\nThe Frontier and the Agent Arena\nCourse Brightspace\nCourse Brightspace\n- Video: What is Claude Code? (Claude, 2:55 min)- [Video: Claude\n\n\n\n\n\n💼 Module 4 · From agent to business · Would a manager launch it?\n\n\n\n\n\nTopic\nNotebook\nData\nSupplementary Materials\n\n\n\n\nShip It? Cost, Value, and Governance\nCourse Brightspace\nCourse Brightspace\n- Video: What Drives AI Costs? From Model Size to AI Agents (IBM Technology, 10:29 min)- Video: Mastering AI Risk: NIST’s Risk Management Framework Explained (IBM Technology, 8:49 min)- Reading: Workers with less experience gain the most from generative AI (MIT Sloan)\n\n\nCapstone Presentations, Day 1\nCourse Brightspace\nCourse Brightspace\n\n\n\nCapstone Presentations, Day 2\nCourse Brightspace\nCourse Brightspace\n\n\n\n\n\n\nData: “Iowa Liquor Sales, 2025” and “Iowa Liquor Sales, 2026,” Iowa Department of Revenue, Alcohol Operations Bureau, Iowa Data Hub. License: CC BY 4.0. Some values were changed for teaching. Casey’s results come from its reports to the U.S. Securities and Exchange Commission.",
+    "crumbs": [
+      "Material"
+    ]
+  },
+  {
+    "objectID": "schedule.html",
+    "href": "schedule.html",
+    "title": "Schedule",
+    "section": "",
+    "text": "This page says what we do in each class. The notebooks, assignments, quizzes, and due dates are on the Course Brightspace page.\n\n\n🚀 Module 1 · One agent that works · Can you trust the number it gives you?\n\n\n\n\n\n\n\n\n\n\n\n\nWeek\nDay\nDate\nTopic\nWhat We Do\n\n\n\n\n1\nM\nMar 8\nWhat Is an Agent?\nA quick look at the course, then the first question: what can an agent do that a chatbot cannot? You give a free AI model its first tool and watch “I do not know” become a computed number.\n\n\n1\nW\nMar 10\nThe Agent Loop and Its Tools\nThink, act, look, repeat, stop. You build Agent 1, the Data Puller, which answers a manager’s questions from a company database and says so when the answer is not there.\n\n\n2\n\nMar 15 to 20\nSpring Break\nNo class.\n\n\n3\nM\nMar 22\nAgents That Write and Run Code\nYou build Agent 2, the Explorer. It checks 2.5 million rows of real sales and finds out whether a sudden drop in margin really happened. The capstone starts.\n\n\n3\nW\nMar 24\nContext, Documents, and Memory\nAn open-book exam for an agent. You build Agent 3, the Report Reader, which finds the right page in a company’s reports and cites it.\n\n\n4\nM\nMar 29\nPlanning and Prediction\nYou build Agent 4, the Forecaster. It writes a plan, makes a forecast, and must beat a simple baseline. At the end of class we look for the real number.\n\n\n\n\n\n🔎 Module 2 · An agent you can trust · How do you know that it works?\n\n\n\n\n\n\n\n\n\n\n\n\nWeek\nDay\nDate\nTopic\nWhat We Do\n\n\n\n\n4\nW\nMar 31\nTesting Agents\nOne good demo is not proof. You write test questions with known answers, measure your agent, repair one failure, and measure again.\n\n\n5\nM\nApr 5\nConnections and Skills\nYou plug company data into an agent through MCP and write a SKILL.md file that teaches it how to produce an executive report.\n\n\n5\nW\nApr 7\nMidterm Exam\nIn class, on paper, for the whole period. A practice notebook with the same format is available before the exam.\n\n\n\n\n\n🤝 Module 3 · Beyond one agent · When do you need more, and what can go wrong?\n\n\n\n\n\n\n\n\n\n\n\n\nWeek\nDay\nDate\nTopic\nWhat We Do\n\n\n\n\n6\nM\nApr 12\nTeams of Agents\nWhen is a second agent worth its cost? You build Agent 5, the Analytics Crew, and answer the big question of the course: why did the margin drop?\n\n\n6\nW\nApr 14\nSecurity, Guardrails, and Human Approval\nYou study how an agent can be tricked by the text it reads, and you add the protections that stop it, including a person who approves.\n\n\n7\nM\nApr 19\nThe Frontier and the Agent Arena\nWhat the newest agents can do and what they cost. Then the Agent Arena: every team gets the same new data and the same questions, live.\n\n\n\n\n\n💼 Module 4 · From agent to business · Would a manager launch it?\n\n\n\n\n\n\n\n\n\n\n\n\nWeek\nDay\nDate\nTopic\nWhat We Do\n\n\n\n\n7\nW\nApr 21\nShip It? Cost, Value, and Governance\nIs the agent worth it, and who is responsible for it? Teams test each other’s agents, and each of you explains one part of your own.\n\n\n8\nM\nApr 26\nCapstone Presentations, Day 1\nTeams present a working agent, live, to an audience of managers.\n\n\n8\nW\nApr 28\nCapstone Presentations, Day 2\nThe second group presents. Then we close the course: what you take with you.\n\n\n\n\n\nMeets Mondays and Wednesdays, 2:50 to 4:20 PM, RAWL 4082. The schedule may change to fit the learning pace of the class. Changes are announced in class and on Brightspace.",
+    "crumbs": [
+      "Schedule"
+    ]
+  }
+]

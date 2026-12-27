@@ -1,0 +1,88 @@
+---
+title: "Schedule"
+author: "Davi Moreira"
+format:
+  html:
+    page-layout: full
+    toc: false
+---
+
+<!-- Written by _production/build_site.py. Change course_data.py or that script, not this file. -->
+
+```{=html}
+<style>
+  .overflow-table { font-size: 0.85rem; width: 100%; table-layout: fixed; line-height: 1.25; }
+  .overflow-table table { table-layout: fixed; width: 100%; }
+  .overflow-table th, .overflow-table td { padding: 0.35rem; text-align: left; word-wrap: break-word; vertical-align: top; }
+  .overflow-table th:nth-child(1), .overflow-table td:nth-child(1) { width: 6%; }
+  .overflow-table th:nth-child(2), .overflow-table td:nth-child(2) { width: 5%; }
+  .overflow-table th:nth-child(3), .overflow-table td:nth-child(3) { width: 11%; }
+  .overflow-table th:nth-child(4), .overflow-table td:nth-child(4) { width: 26%; }
+  .overflow-table th:nth-child(5), .overflow-table td:nth-child(5) { width: 52%; }
+  .caseband { font-size: 0.92rem; font-weight: 600; padding: 0.55rem 0.9rem; margin: 1.3rem 0 0 0; border-radius: 7px 7px 0 0;
+    background: #CFB991; color: #1a1a1a; border-left: 7px solid #8E6F3E; }
+  .caseband p { margin: 0; }
+  .caseband-case2 { background: #373A36; color: #ffffff; border-left: 7px solid #CFB991; }
+  .caseband .case-q { font-weight: 400; font-style: italic; opacity: 0.9; }
+  .below-table { font-size: 0.85rem; line-height: 1.25; margin-top: 1rem; }
+</style>
+```
+
+This page says what we do in each class. The notebooks, assignments, quizzes, and due dates are on the **Course Brightspace** page.
+
+<br>
+
+::: {.caseband}
+🚀 **Module 1** · One agent that works · [Can you trust the number it gives you?]{.case-q}
+:::
+
+::: overflow-table
+| **Week** | **Day** | **Date** | **Topic** | **What We Do** |
+|------------------|---------------|---------------------------------|------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **1** | **M** | Mar 8 | **What Is an Agent?** | A quick look at the course, then the first question: what can an agent do that a chatbot cannot? You give a free AI model its first tool and watch "I do not know" become a computed number. |
+| **1** | **W** | Mar 10 | **The Agent Loop and Its Tools** | Think, act, look, repeat, stop. You build Agent 1, the Data Puller, which answers a manager's questions from a company database and says so when the answer is not there. |
+| **2** |  | Mar 15 to 20 | *Spring Break* | *No class.* |
+| **3** | **M** | Mar 22 | **Agents That Write and Run Code** | You build Agent 2, the Explorer. It checks 2.5 million rows of real sales and finds out whether a sudden drop in margin really happened. The capstone starts. |
+| **3** | **W** | Mar 24 | **Context, Documents, and Memory** | An open-book exam for an agent. You build Agent 3, the Report Reader, which finds the right page in a company's reports and cites it. |
+| **4** | **M** | Mar 29 | **Planning and Prediction** | You build Agent 4, the Forecaster. It writes a plan, makes a forecast, and must beat a simple baseline. At the end of class we look for the real number. |
+:::
+
+::: {.caseband .caseband-case2}
+🔎 **Module 2** · An agent you can trust · [How do you know that it works?]{.case-q}
+:::
+
+::: overflow-table
+| **Week** | **Day** | **Date** | **Topic** | **What We Do** |
+|------------------|---------------|---------------------------------|------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **4** | **W** | Mar 31 | **Testing Agents** | One good demo is not proof. You write test questions with known answers, measure your agent, repair one failure, and measure again. |
+| **5** | **M** | Apr 5 | **Connections and Skills** | You plug company data into an agent through MCP and write a SKILL.md file that teaches it how to produce an executive report. |
+| **5** | **W** | Apr 7 | **Midterm Exam** | In class, on paper, for the whole period. A practice notebook with the same format is available before the exam. |
+:::
+
+::: {.caseband}
+🤝 **Module 3** · Beyond one agent · [When do you need more, and what can go wrong?]{.case-q}
+:::
+
+::: overflow-table
+| **Week** | **Day** | **Date** | **Topic** | **What We Do** |
+|------------------|---------------|---------------------------------|------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **6** | **M** | Apr 12 | **Teams of Agents** | When is a second agent worth its cost? You build Agent 5, the Analytics Crew, and answer the big question of the course: why did the margin drop? |
+| **6** | **W** | Apr 14 | **Security, Guardrails, and Human Approval** | You study how an agent can be tricked by the text it reads, and you add the protections that stop it, including a person who approves. |
+| **7** | **M** | Apr 19 | **The Frontier and the Agent Arena** | What the newest agents can do and what they cost. Then the Agent Arena: every team gets the same new data and the same questions, live. |
+:::
+
+::: {.caseband .caseband-case2}
+💼 **Module 4** · From agent to business · [Would a manager launch it?]{.case-q}
+:::
+
+::: overflow-table
+| **Week** | **Day** | **Date** | **Topic** | **What We Do** |
+|------------------|---------------|---------------------------------|------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **7** | **W** | Apr 21 | **Ship It? Cost, Value, and Governance** | Is the agent worth it, and who is responsible for it? Teams test each other's agents, and each of you explains one part of your own. |
+| **8** | **M** | Apr 26 | **Capstone Presentations, Day 1** | Teams present a working agent, live, to an audience of managers. |
+| **8** | **W** | Apr 28 | **Capstone Presentations, Day 2** | The second group presents. Then we close the course: what you take with you. |
+:::
+
+::: below-table
+Meets Mondays and Wednesdays, 2:50 to 4:20 PM, RAWL 4082. The schedule may change to fit the learning pace of the class. Changes are announced in class and on Brightspace.
+:::
